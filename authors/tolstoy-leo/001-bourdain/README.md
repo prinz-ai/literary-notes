@@ -1,6 +1,6 @@
 [Collection](../../../) / [Leo Tolstoy](../)
 
-# Who was Tolstoy asking to keep silent about Georgia?
+# Whom was Tolstoy asking to keep silent about Georgia?
 
 *Literary Notes · No. 001 · 24 December 2026 · Identification of a letter*
 
@@ -111,6 +111,6 @@ Photograph from RR Auction, sale 743, lot 377. The complete page is reproduced h
 
 ## Citation and revisions
 
-Literary Notes. “[Who was Tolstoy asking to keep silent about Georgia?](https://github.com/prinz-ai/literary-notes/tree/main/authors/tolstoy-leo/001-bourdain)” No. 001, 24 December 2026.
+Literary Notes. “[Whom was Tolstoy asking to keep silent about Georgia?](https://github.com/prinz-ai/literary-notes/tree/main/authors/tolstoy-leo/001-bourdain)” No. 001, 24 December 2026.
 
 First edition. Research, transcription, and translations were prepared with AI assistance.
