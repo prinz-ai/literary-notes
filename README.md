@@ -8,10 +8,12 @@ Short research notes on writers and their works. Each note explains what scholar
 
 | Published | Author | Document date | Finding | Read |
 | --- | --- | --- | --- | --- |
+| 24 Dec 2026 | [Anton Chekhov](authors/chekhov-anton/) | 12 Dec 1890 | Royalty statement no. 528 helps date Chekhov’s “I’m back” letter and identify its recipient. | [Note 002](authors/chekhov-anton/002-kondratyev/) · [Letter](authors/chekhov-anton/002-kondratyev/#the-letter) · [PDF](authors/chekhov-anton/002-kondratyev/note.pdf) |
 | 24 Dec 2026 | [Leo Tolstoy](authors/tolstoy-leo/) | 8 Feb 1905 | A letter catalogued without a recipient matches Tolstoy’s request to a journalist to keep silent about Guria. | [Note 001](authors/tolstoy-leo/001-bourdain/) · [Letter](authors/tolstoy-leo/001-bourdain/#the-letter) · [PDF](authors/tolstoy-leo/001-bourdain/note.pdf) |
 
 ## By author
 
+- [Chekhov, Anton · Антон Чехов](authors/chekhov-anton/)
 - [Tolstoy, Leo · Лев Толстой](authors/tolstoy-leo/)
 
 ## How to check and cite a note
