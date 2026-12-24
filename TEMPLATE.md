@@ -43,3 +43,5 @@
 ## Citation and revisions
 
 [Project name, title, permanent note number, publication date, stable link. Add dated corrections here as needed.]
+
+Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](README.md#reuse).

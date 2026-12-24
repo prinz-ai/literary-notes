@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+type: dataset
+title: "Literary Notes"
+authors:
+  - name: "Literary Notes"
+message: "For an individual finding, use the suggested citation in the note. To cite the collection as a whole, use this record. Attribution is welcome but optional under CC0."
+abstract: "A collection of literary research notes, documentary transcriptions, and English translations. CC0 covers the project's own contributions. Third-party material retains its existing rights status."
+date-released: "2026-12-24"
+url: "https://github.com/prinz-ai/literary-notes"
+license: CC0-1.0

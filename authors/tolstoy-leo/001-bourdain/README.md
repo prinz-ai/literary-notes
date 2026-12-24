@@ -114,3 +114,5 @@ Photograph from RR Auction, sale 743, lot 377. The complete page is reproduced h
 Literary Notes. “[Whom was Tolstoy asking to keep silent about Georgia?](https://github.com/prinz-ai/literary-notes/tree/main/authors/tolstoy-leo/001-bourdain)” No. 001, 24 December 2026.
 
 First edition. Research, transcription, and translations were prepared with AI assistance.
+
+Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).

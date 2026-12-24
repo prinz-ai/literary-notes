@@ -107,3 +107,5 @@ Photograph from RR Auction, sale 725, lot 608. The complete sheet is reproduced 
 Literary Notes. [“I’m Back” — Identifying a Letter Written by Anton Chekhov Five Days After His Return from Sakhalin](https://github.com/prinz-ai/literary-notes/tree/main/authors/chekhov-anton/002-kondratyev). No. 002, 24 December 2026.
 
 First edition. Research, transcription, and translations were prepared with AI assistance.
+
+Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
