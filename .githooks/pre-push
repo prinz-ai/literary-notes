@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Check the complete publication history reachable from each outgoing branch."""
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+def git(*args):
+    return subprocess.check_output(["git", *args])
+
+def block(reason):
+    sys.exit("Publication stopped: " + reason)
+
+def inspect_text(data):
+    if re.search(rb"[a-z0-9_.+-]+@[a-z0-9.-]+\.[a-z]{2,}|/(?:Users|home)/[^/\s]+/|file[:]/{2}|Co-authored-by[:]|Signed-off-by[:]", data, re.I):
+        block("review contact information, paths, or attribution")
+    home = Path.home().name.casefold()
+    if len(home) >= 7 and home in re.sub(r"\W", "", data.decode("utf8","ignore").casefold()):
+        block("review machine-specific information")
+
+checked = set()
+for update in sys.stdin:
+    local, tip, remote, old = update.strip().split()
+    if not tip.strip("0"):
+        continue
+    if git("cat-file", "-t", tip).strip() != b"commit":
+        block("use a branch or lightweight tag without separate tagger metadata")
+    for commit in git("rev-list", tip).splitlines():
+        if commit in checked:
+            continue
+        checked.add(commit)
+        raw = git("cat-file", "commit", commit)
+        header, _, message = raw.partition(b"\n\n")
+        for role in (b"author", b"committer"):
+            if not re.search(rb"^"+role+rb" Literary Notes <> [0-9]+ \+0000$", header, re.M):
+                block("use Literary Notes, empty email and UTC for both Git identities")
+        if b"gpgsig" in header or b"mergetag" in header:
+            block("unexpected signature or tag metadata")
+        inspect_text(message)
+        for item in git("ls-tree", "-rz", commit).split(b"\0"):
+            if not item:
+                continue
+            attrs, path = item.split(b"\t", 1)
+            inspect_text(path)
+            mode, kind, oid = attrs.split()
+            if kind != b"blob" or mode == b"120000":
+                block("review linked material separately")
+            if oid in checked:
+                continue
+            checked.add(oid)
+            data = git("cat-file", "blob", oid)
+            if data.startswith(b"%PDF"):
+                for args in (["pdfinfo", "-"], ["pdfinfo", "-url", "-"], ["pdftotext", "-", "-"]):
+                    inspect_text(subprocess.check_output(args, input=data))
+            elif data.startswith(b"\xff\xd8"):
+                if re.search(rb"Exif\x00\x00|<x:xmpmeta|Photoshop 3\.0", data):
+                    block("review and strip JPEG metadata")
+            elif b"\0" in data:
+                block("review the new binary format before extending this check")
+            else:
+                inspect_text(data)
