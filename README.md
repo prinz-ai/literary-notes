@@ -8,7 +8,7 @@ Short research notes on writers and their works. Each note explains what scholar
 
 | Published | Author | Document date | Finding | Read |
 | --- | --- | --- | --- | --- |
-| 24 Dec 2026 | [Boris Pasternak](authors/pasternak-boris/) | 6 Feb 1936 | A handwritten surname links Pasternak’s appeal to the dismissal of staff at Moscow’s House of the Soviet Writer. | [Note 003](authors/pasternak-boris/003-chebotarevskaya/) · [Letter](authors/pasternak-boris/003-chebotarevskaya/#the-letter) · [PDF](authors/pasternak-boris/003-chebotarevskaya/note.pdf) |
+| 24 Dec 2026 | [Boris Pasternak](authors/pasternak-boris/) | 6 Feb 1936 | A handwritten surname links Pasternak’s appeal to the staff fired from Moscow’s House of the Soviet Writer. | [Note 003](authors/pasternak-boris/003-chebotarevskaya/) · [Letter](authors/pasternak-boris/003-chebotarevskaya/#the-letter) · [PDF](authors/pasternak-boris/003-chebotarevskaya/note.pdf) |
 | 24 Dec 2026 | [Anton Chekhov](authors/chekhov-anton/) | 12 Dec 1890 | Royalty statement no. 528 helps date Chekhov’s “I’m back” letter and identify its recipient. | [Note 002](authors/chekhov-anton/002-kondratyev/) · [Letter](authors/chekhov-anton/002-kondratyev/#the-letter) · [PDF](authors/chekhov-anton/002-kondratyev/note.pdf) |
 | 24 Dec 2026 | [Leo Tolstoy](authors/tolstoy-leo/) | 8 Feb 1905 | A letter catalogued without a recipient matches Tolstoy’s request to a journalist to keep silent about Guria. | [Note 001](authors/tolstoy-leo/001-bourdain/) · [Letter](authors/tolstoy-leo/001-bourdain/#the-letter) · [PDF](authors/tolstoy-leo/001-bourdain/note.pdf) |
 

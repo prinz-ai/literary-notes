@@ -4,7 +4,7 @@
 
 *Literary Notes · No. 003 · 24 December 2026 · Identification of the subject of a letter*
 
-On 6 February 1936, Boris Pasternak asked Aleksandr Shcherbakov to reconsider an audit commission’s decision. We identify the woman he singled out as **Evgenia Nikolaevna Chebotarevskaya**, director of Moscow’s House of the Soviet Writer. He also spoke up for the other dismissed employees.
+On 6 February 1936, Boris Pasternak asked Aleksandr Shcherbakov to reconsider an audit commission’s decision. We identify the woman he singled out as **Evgenia Nikolaevna Chebotarevskaya**, director of Moscow’s House of the Soviet Writer. He also spoke up for the other employees who were fired.
 
 [Russian and English](#the-letter) · [Manuscript](letter.jpg) · [Envelope](envelope.jpg) · [Printable note](note.pdf) · [Sources](#sources)
 
@@ -12,7 +12,7 @@ On 6 February 1936, Boris Pasternak asked Aleksandr Shcherbakov to reconsider an
 
 **Pasternak’s correspondence.** In the [2005 edition of his letters](https://djvu.online/file/VpeNSWBJtsuRK), no. 748 is addressed to his parents in early January 1936. He wrote the next letter, no. 749, to Konstantin Fedin on 28 February. The [name index in volume X](https://ru.djvu.online/file/LEQXGaS9u1N4i) points to eight letters in which Shcherbakov figures. Two are addressed to him, nos. 920 and 938, dated 16 July 1943 and 5 May 1944.
 
-**The dispute at the House.** In [*Повседневная жизнь советских писателей* (2005), p. 45](https://djvu.online/file/R08mzJOsRoh7d), historian Valentina Antipina describes a dispute over the House’s finances, including bonuses paid to staff. On 3 March 1936 the Secretariat of the Union of Soviet Writers reprimanded the director, E. Chebotarevskaya. It dismissed her deputy, Krylov, and the chief accountant, Serov. Antipina’s account of the decision makes no mention of an intervention by Pasternak.
+**The dispute at the House.** In [*Повседневная жизнь советских писателей* (2005), p. 45](https://djvu.online/file/R08mzJOsRoh7d), historian Valentina Antipina describes a dispute over the House’s finances, including bonuses paid to staff. On 3 March 1936 the Secretariat of the Union of Soviet Writers reprimanded the director, E. Chebotarevskaya. It fired her deputy, Krylov, and the chief accountant, Serov. Antipina’s account of the decision makes no mention of an intervention by Pasternak.
 
 ## What we found
 
@@ -23,7 +23,7 @@ The [envelope](envelope.jpg) names the recipient, Aleksandr Sergeyevich Shcherba
 | Pasternak’s words | What they tell us |
 | --- | --- |
 | «в отношении Е. Н. Чеботаревской» | “In the case of E. N. Chebotarevskaya.” The phrase *в отношении* takes the genitive. The feminine form ends in *-ской*. The masculine surname Чеботаревский would appear here as *Чеботаревского*. |
-| «всех остальных уволенных» | “All the others who were dismissed.” The word *остальных* places the woman in the group whose dismissal Pasternak contests. |
+| «всех остальных уволенных» | “All the others who were fired.” The word *остальных* (“the others”) tells us that Pasternak counted her among them. |
 
 The letter mentions a commission’s decision and asks for reconsideration. It says nothing about an arrest or imprisonment.
 
@@ -52,11 +52,11 @@ Antipina tells us how the director defended the payments and what the Union deci
 
 The letter is absent from the 2005 edition. It belongs chronologically between nos. 748 and 749. It predates the earlier of the two letters to Shcherbakov printed in volume IX by more than seven years.
 
-> **Boris Pasternak to Aleksandr Sergeyevich Shcherbakov.** 6 February 1936. Russian. One signed page and an addressed envelope. Appeal on behalf of E. N. Chebotarevskaya and other dismissed employees [of the House of the Soviet Writer, Moscow].
+> **Boris Pasternak to Aleksandr Sergeyevich Shcherbakov.** 6 February 1936. Russian. One signed page and an addressed envelope. Appeal on behalf of E. N. Chebotarevskaya and other employees fired [from the House of the Soviet Writer, Moscow].
 
 ## What remains uncertain
 
-**Did the appeal make a difference?** Pasternak’s wording implies that Chebotarevskaya faced dismissal. By 3 March the recorded sanction was a reprimand. The letter alone cannot tell us whether the commission’s decision had already taken effect, whether Shcherbakov received the appeal, or what influenced the Secretariat. Pasternak gives no names for the other employees. We cannot tell whether Krylov and Serov were among those he had in mind.
+**Did the appeal make a difference?** Pasternak’s wording implies that Chebotarevskaya was to be fired. By 3 March the recorded sanction was a reprimand. The letter alone cannot tell us whether the commission’s decision had already taken effect, whether Shcherbakov received the appeal, or what influenced the Secretariat. Pasternak gives no names for the other employees. We cannot tell whether Krylov and Serov were among those he had in mind.
 
 **The identification is highly probable.** Pasternak gives the initials and surname but leaves the institution unnamed. The matching office, the recipient’s role, and the timing of the financial inquiry support the identification. We examined photographs, the published account, and the archive’s catalogue entry. We have not examined the physical letter or the full meeting transcript.
 
@@ -88,7 +88,7 @@ We have joined words split across lines and regularized spacing. The capitalizat
 
 > Dear Aleksandr Sergeyevich,
 >
-> Please intervene and reconsider the audit commission’s decision. It seems to me both unjust and wrong in the case of E. N. Chebotarevskaya, where this is glaringly obvious, and in the case of all the others who were dismissed. Why ruin what took so much effort to build? Warm regards.
+> Please intervene and reconsider the audit commission’s decision. It seems to me both unjust and wrong in the case of E. N. Chebotarevskaya, where this is glaringly obvious, and in the case of all the others who were fired. Why ruin what took so much effort to build? Warm regards.
 >
 > Yours, B. Pasternak
 >
