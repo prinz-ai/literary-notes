@@ -8,6 +8,7 @@ Short research notes on writers and their works. Each note explains what scholar
 
 | Published | Author | Document date | Finding | Read |
 | --- | --- | --- | --- | --- |
+| 26 Dec 2026 | [Alexander Kuprin](authors/kuprin-alexander/) | 20 Oct 1934 | A New York newspaper preserves Kuprin’s signed appeal for children in exile, absent from the 2016 bibliography. | [Note 005](authors/kuprin-alexander/005-letter-from-paris/) · [Letter](authors/kuprin-alexander/005-letter-from-paris/#the-letter) · [Clipping](authors/kuprin-alexander/005-letter-from-paris/kuprin-1934.jpg) · [PDF](authors/kuprin-alexander/005-letter-from-paris/note.pdf) |
 | 24 Dec 2026 | [Maxim Gorky](authors/gorky-maxim/) | 6 May 1911 | A letter from Capri and a journal cover identify the Naples concert society Gorky praised for championing Russian music. | [Note 004](authors/gorky-maxim/004-clausetti/) · [Letter](authors/gorky-maxim/004-clausetti/#the-letter) · [PDF](authors/gorky-maxim/004-clausetti/note.pdf) |
 | 24 Dec 2026 | [Boris Pasternak](authors/pasternak-boris/) | 6 Feb 1936 | A handwritten surname links Pasternak’s appeal to the staff fired from Moscow’s House of the Soviet Writer. | [Note 003](authors/pasternak-boris/003-chebotarevskaya/) · [Letter](authors/pasternak-boris/003-chebotarevskaya/#the-letter) · [PDF](authors/pasternak-boris/003-chebotarevskaya/note.pdf) |
 | 24 Dec 2026 | [Anton Chekhov](authors/chekhov-anton/) | 12 Dec 1890 | Royalty statement no. 528 helps date Chekhov’s “I’m back” letter and identify its recipient. | [Note 002](authors/chekhov-anton/002-kondratyev/) · [Letter](authors/chekhov-anton/002-kondratyev/#the-letter) · [PDF](authors/chekhov-anton/002-kondratyev/note.pdf) |
@@ -17,6 +18,7 @@ Short research notes on writers and their works. Each note explains what scholar
 
 - [Chekhov, Anton · Антон Чехов](authors/chekhov-anton/)
 - [Gorky, Maxim · Максим Горький](authors/gorky-maxim/)
+- [Kuprin, Alexander · Александр Куприн](authors/kuprin-alexander/)
 - [Pasternak, Boris · Борис Пастернак](authors/pasternak-boris/)
 - [Tolstoy, Leo · Лев Толстой](authors/tolstoy-leo/)
 
