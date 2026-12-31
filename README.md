@@ -8,6 +8,7 @@ Short research notes on writers and their works. Each note explains what scholar
 
 | Published | Author | Document date | Finding | Read |
 | --- | --- | --- | --- | --- |
+| 31 Dec 2026 | [Mikhail Bulgakov](authors/bulgakov-mikhail/) | 22 Jul 1932 | A corrected transcription of Bulgakov’s letter in the voice of his cat, published by Litfond in 2016. | [Note 006](authors/bulgakov-mikhail/006-letter-from-a-cat/) · [Letter](authors/bulgakov-mikhail/006-letter-from-a-cat/#the-letter) · [Manuscript](authors/bulgakov-mikhail/006-letter-from-a-cat/#facsimiles) · [PDF](authors/bulgakov-mikhail/006-letter-from-a-cat/note.pdf) |
 | 26 Dec 2026 | [Alexander Kuprin](authors/kuprin-alexander/) | 20 Oct 1934 | A New York newspaper preserves Kuprin’s signed appeal for children in exile, absent from the 2016 bibliography. | [Note 005](authors/kuprin-alexander/005-letter-from-paris/) · [Letter](authors/kuprin-alexander/005-letter-from-paris/#the-letter) · [Clipping](authors/kuprin-alexander/005-letter-from-paris/kuprin-1934.jpg) · [PDF](authors/kuprin-alexander/005-letter-from-paris/note.pdf) |
 | 24 Dec 2026 | [Maxim Gorky](authors/gorky-maxim/) | 6 May 1911 | A letter from Capri and a journal cover identify the Naples concert society Gorky praised for championing Russian music. | [Note 004](authors/gorky-maxim/004-clausetti/) · [Letter](authors/gorky-maxim/004-clausetti/#the-letter) · [PDF](authors/gorky-maxim/004-clausetti/note.pdf) |
 | 24 Dec 2026 | [Boris Pasternak](authors/pasternak-boris/) | 6 Feb 1936 | A handwritten surname links Pasternak’s appeal to the staff fired from Moscow’s House of the Soviet Writer. | [Note 003](authors/pasternak-boris/003-chebotarevskaya/) · [Letter](authors/pasternak-boris/003-chebotarevskaya/#the-letter) · [PDF](authors/pasternak-boris/003-chebotarevskaya/note.pdf) |
@@ -16,6 +17,7 @@ Short research notes on writers and their works. Each note explains what scholar
 
 ## By author
 
+- [Bulgakov, Mikhail · Михаил Булгаков](authors/bulgakov-mikhail/)
 - [Chekhov, Anton · Антон Чехов](authors/chekhov-anton/)
 - [Gorky, Maxim · Максим Горький](authors/gorky-maxim/)
 - [Kuprin, Alexander · Александр Куприн](authors/kuprin-alexander/)
