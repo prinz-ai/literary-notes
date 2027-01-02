@@ -26,7 +26,7 @@ These notes present discoveries of potential interest to literary scholars, incl
 
 ## Reuse
 
-Literary Notes dedicates its original contributions to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), to the fullest extent permitted by law. You may copy, adapt, translate, redistribute, and use our work commercially without asking permission. This includes our research notes, editorial work, transcriptions, English translations, and code. [Full legal text](LICENSE).
+Literary Notes dedicates its original contributions to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), to the fullest extent permitted by law. You may copy, adapt, translate, redistribute, and use my work commercially without asking permission. This includes my research notes, editorial work, transcriptions, English translations, and code. [Full legal text](LICENSE).
 
 **Citation is welcome and optional under CC0.** Each note includes a suggested citation. For the collection as a whole, use [the collection citation](CITATION.cff).
 
