@@ -8,7 +8,7 @@
 
 ### 8 February 1905 · To [Bourdain] of *Le Matin*
 
-A French letter opens with a single word, *Monsieur*. At dinner that evening Tolstoy told his companions who the man was, what he had asked him to omit, and why it mattered that the story would come from Tolstoy.
+A French letter opens with a single word, *Monsieur*. I propose that Tolstoy wrote to Bourdain of *Le Matin*. At dinner that evening Tolstoy told his companions why he had asked the journalist to keep silent about Guria.
 
 [Read note 001](001-bourdain/) · [French and English](001-bourdain/#the-letter) · [Manuscript](001-bourdain/letter.jpg) · [PDF](001-bourdain/note.pdf)
 

@@ -2,15 +2,15 @@
 
 *Literary Notes · No. [number] · [publication date] · [finding type]*
 
-[One or two sentences explaining what a reader can now say about the author or work. Link to the evidence and any printable edition.]
+[My finding in one or two sentences. Use the first person singular for my work and preserve the voice of quoted sources. Link to the evidence and any printable edition.]
 
 ## What scholarship already knew
 
 [Name the relevant edition, catalogue, or study. Quote the specific passage or describe the gap. Give the page or record number and a direct link. Date the claim.]
 
-## What we found
+## What I found
 
-[Identify the document and where it can be examined. Separate the discovery of a source from a new attribution, reading, date, or connection between known sources.]
+[What I found and where the document can be examined. Distinguish a new source from a new attribution, reading, date, or connection between known sources.]
 
 ## Why the evidence fits
 
@@ -22,11 +22,11 @@
 
 ## What remains uncertain
 
-[Distinguish confidence in the finding from priority. List the main editions, variants, languages, and catalogues checked. Identify evidence that could change the conclusion.]
+[My assessment of the evidence and, separately, of the finding’s priority. List the editions, variants, languages, and catalogues I checked. Identify evidence that could change my conclusion.]
 
 ## The document
 
-[Credit and link the holding institution or catalogue. Include a facsimile where appropriate. If only a fragment is visible, define its extent. Explain any normalization, gaps, or uncertain readings.]
+[Credit and link the holding institution or catalogue. Include a facsimile where appropriate. If only a fragment is visible, define its extent. Describe my editorial changes and flag gaps and uncertain readings.]
 
 ### Original
 
@@ -44,4 +44,6 @@
 
 [Project name, title, permanent note number, publication date, stable link. Add dated corrections here as needed.]
 
-Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](README.md#reuse).
+[Any AI assistance I used in research, transcription, or translation.]
+
+I dedicate my original editorial work, transcription, and translation to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](README.md#reuse).

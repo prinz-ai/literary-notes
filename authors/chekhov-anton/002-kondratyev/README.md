@@ -4,7 +4,7 @@
 
 *Literary Notes · No. 002 · 24 December 2026 · Identification of a letter*
 
-Chekhov dated the letter “12 December” and addressed it to “Ivan Maksimovich.” A few lines in a lighter hand above the salutation link it to a royalty statement in Moscow. We propose that Chekhov wrote to **Ivan Maksimovich Kondratyev on 12 December 1890**, five days after returning from Sakhalin.
+Chekhov dated the letter “12 December” and addressed it to “Ivan Maksimovich.” A few lines in a lighter hand above the salutation link it to a royalty statement in Moscow. I propose that Chekhov wrote to **Ivan Maksimovich Kondratyev on 12 December 1890**, five days after returning from Sakhalin.
 
 [Russian and English](#the-letter) · [Manuscript](letter.jpg) · [Printable note](note.pdf) · [Sources](#sources)
 
@@ -14,7 +14,7 @@ While Chekhov was away, his family [moved into an outbuilding at Firgang’s hou
 
 [Иван Максимович Кондратьев](https://feb-web.ru/feb/chekhov/texts/sp0/pi4/pi4-587-.htm?cmd=2#%24p606) was secretary of the Society of Russian Dramatic Writers and Opera Composers. Chekhov wrote to him about the royalties due for performances of his plays. The [recipient index to volume 4 of the collected letters](https://feb-web.ru/feb/chekhov/texts/sp0/pi4/pi4-640-.htm?cmd=2#%24p641) lists six letters to him. It jumps from 7 March 1890 to 14 February 1891.
 
-## What we found
+## What I found
 
 In September 2025 [RR Auction offered a signed letter](https://www.rrauction.com/auctions/lot-detail/350480007250608-anton-chekhov-autograph-letter-signed-providing-his-new-moscow-address-malaya-dmitrovka-house-of-firgang/) without identifying the year or the recipient’s surname. Chekhov announces his return, gives his new address, and asks Ivan Maksimovich to have his account prepared.
 
@@ -26,7 +26,7 @@ In the society’s records, the Russian State Archive of Literature and Art (RGA
 
 “A. P. Chekhov’s acknowledgment of receipt of money under statement no. 528 of 14 December 1890.”
 
-The number and date give us a way to connect two documents that have come down to us separately. Chekhov requested his account on the 12th. The society’s statement bears a date two days later.
+The number and date connect two documents that survived separately. Chekhov requested his account on the 12th. The society’s statement bears a date two days later.
 
 ## Why the evidence fits
 
@@ -43,7 +43,7 @@ There is also an earlier parallel. Chekhov asked Kondratyev for his account on 7
 
 ## What changes
 
-The identification adds an apparently uncollected letter to the first week of Chekhov’s return. We can see him telling the man who handled his theatrical royalties where he now lived and arranging to call in person.
+The identification adds an apparently uncollected letter to the first week of Chekhov’s return. Chekhov writes to the man who handled his theatrical royalties, gives his new address, and arranges to call in person.
 
 > **Anton Chekhov to Ivan Maksimovich [Kondratyev].** [Moscow], 12 December [1890] Old Style (24 December 1890 New Style). Russian. One signed page with accounting annotations. Compare RGALI, fond 2097, inventory 2, file 2156, statement no. 528.
 
@@ -53,9 +53,9 @@ It also restores a small joke to the English version. The auction’s partial tr
 
 **Two other records deserve attention.** The [scholarly chronology for 11–14 December](https://feb-web.ru/feb/chekhov/lc-abc/lc2/lc2-311-.htm?cmd=2#%24p497) records a missing letter to the actor Pavel Svobodin. His reply quotes different words and mentions a voucher for 299 rubles 5 kopecks. The [editors’ note to letter 955](https://feb-web.ru/feb/chekhov/texts/sp0/pi4/pi4-369-.htm?cmd=2#%24p468) lists a second December statement, no. 838 of 21 December 1890, for 53 rubles 25 kopecks. Neither accounts for no. 528.
 
-**The identification is highly probable.** The surname is supplied from the evidence above. We examined the auction photograph and RGALI’s catalogue description. We have not examined the physical letter or the receipt. The amount on the sheet appears to be 387 rubles 75 kopecks. The catalogue gives no amount, and 14 December is the statement date. The precise payment date remains uncertain.
+**The identification is highly probable.** I supply the surname on the strength of the evidence above. I examined the auction photograph and RGALI’s catalogue description. I have not examined the physical letter or the receipt. The amount on the sheet appears to be 387 rubles 75 kopecks. The catalogue gives no amount, and 14 December is the statement date. The precise payment date remains uncertain.
 
-**Priority is a separate question.** The photograph was public by September 2025. We found no earlier published identification linking the sheet to Kondratyev and statement no. 528. We checked the collected letters, their [1983 corrections and additions](https://biblio.imli.ru/images/abook/russliteratura/Chehov_PSSiP_v_30_tt_S_v_18tt_S_t_30_P_t_12_1983.pdf#page=615), and the 2004 chronology. We also searched by name, address, date, and distinctive wording in Russian and English, and for earlier auction descriptions in French and German. An earlier identification could still surface.
+**Priority is a separate question.** The photograph was public by September 2025. I found no earlier published identification linking the sheet to Kondratyev and statement no. 528. I checked the collected letters, their [1983 corrections and additions](https://biblio.imli.ru/images/abook/russliteratura/Chehov_PSSiP_v_30_tt_S_v_18tt_S_t_30_P_t_12_1983.pdf#page=615), and the 2004 chronology. I also searched by name, address, date, and distinctive wording in Russian and English, and for earlier auction descriptions in French and German. An earlier identification could still surface.
 
 ## The letter
 
@@ -63,7 +63,7 @@ It also restores a small joke to the English version. The auction’s partial tr
 
 ### Russian transcription
 
-We have modernized the spelling, joined words split across lines, and retained Chekhov’s form of the date. The accounting notes above the salutation are discussed separately.
+I have modernized the spelling, joined words split across lines, and retained Chekhov’s form of the date. I discuss the accounting notes above the salutation separately.
 
 > 12 Декабрь.
 >
@@ -106,6 +106,6 @@ Photograph from RR Auction, sale 725, lot 608. The complete sheet is reproduced 
 
 Literary Notes. [“I’m Back” — Identifying a Letter Written by Anton Chekhov Five Days After His Return from Sakhalin](https://github.com/prinz-ai/literary-notes/tree/main/authors/chekhov-anton/002-kondratyev). No. 002, 24 December 2026.
 
-First edition. Research, transcription, and translations were prepared with AI assistance.
+First edition. I used AI to assist with research, transcription, and translation.
 
-Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
+I dedicate my original editorial work, transcription, and translation to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).

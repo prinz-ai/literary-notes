@@ -4,19 +4,19 @@
 
 *Literary Notes · No. 006 · 31 December 2026 · A corrected transcription*
 
-On 22 July 1932, Mikhail Bulgakov wrote to his wife, Lyubov Belozerskaya, in the voice of their cat Utyun. **Litfond published the letter in 2016, with photographs of both sides.** Our only contribution is a corrected transcription.
+On 22 July 1932, Mikhail Bulgakov wrote to his wife, Lyubov Belozerskaya, in the voice of their cat Utyun. **Litfond published the letter in 2016, with photographs of both sides.** My only contribution is a corrected transcription.
 
 [Russian](#russian-transcription) · [English](#english-translation) · [Facsimiles](#facsimiles) · [Printable note](note.pdf) · [Sources](#sources)
 
 ## Earlier transcriptions
 
-[Litfond’s catalogue](https://www.litfund.ru/auction/24/318/) identifies the writer, recipient and date. Three days after the auction, [*Год литературы*](https://godliteratury.ru/articles/2016/09/27/pismo-bulgakova-prodano-za-550-tysyach-ru) printed the letter with the same gaps. [M-Bulgakov.ru](https://m-bulgakov.ru/pamjat/zapiski-risunki-i-rukopisi-bulgakova) already gives part of the basket passage correctly. We make no claim to be the first to read any of these words.
+[Litfond’s catalogue](https://www.litfund.ru/auction/24/318/) identifies the writer, recipient and date. Three days after the auction, [*Год литературы*](https://godliteratury.ru/articles/2016/09/27/pismo-bulgakova-prodano-za-550-tysyach-ru) printed the letter with the same gaps. [M-Bulgakov.ru](https://m-bulgakov.ru/pamjat/zapiski-risunki-i-rukopisi-bulgakova) already gives part of the basket passage correctly. I make no claim to be the first to read any of these words.
 
 ## Three readings
 
-We count the date and title together as the first line on the front. The numbers start again on the back.
+I count the date and title together as the first line on the front. The numbers start again on the back.
 
-| Manuscript | Litfond, 2016 | Our reading |
+| Manuscript | Litfond, 2016 | My reading |
 | --- | --- | --- |
 | [Front](letter-1.jpg), line 3 | как мы ходили | как мы **ездили** |
 | [Front](letter-1.jpg), line 8 | (…) хирурга с критикой | **дала хорошую с крышкой** |
@@ -24,15 +24,15 @@ We count the date and title together as the first line on the front. The numbers
 
 **The ride.** Utyun tells Mama about the trip to Dr Tobolkin’s. The word *ездили* specifies travel by vehicle. A few lines later the cats ride the tram.
 
-**The basket.** Litfond’s «хирурга с критикой» introduces a surgeon and criticism. M-Bulgakov.ru already reads «дала (…) с крышкой». We read the word in the gap as *хорошую*, “a good one.” The feminine ending points back to *корзинку*, the basket. At the gate Valentina Grigoryevna gives them a good one with a lid. The tram inspector never spots the cats.
+**The basket.** Litfond’s «хирурга с критикой» introduces a surgeon and criticism. M-Bulgakov.ru already reads «дала (…) с крышкой». I read the word in the gap as *хорошую*, “a good one.” The feminine ending points back to *корзинку*, the basket. At the gate Valentina Grigoryevna gives them a good one with a lid. The tram inspector never spots the cats.
 
-**The prescription.** In the catalogue Utyun says “I’ll send the prescription.” On the [back of the sheet](letter-2.jpg) Bulgakov underlines three words separately. We read “I’m enclosing a copy of the prescription.” Compare *прилагаю* at the end of line 3 with the same word at the end of line 19. In the postscript Papa doubts the village has the medicine, but the cat insists, “I’m enclosing it anyway.” Whether a copy went with the letter is unknown.
+**The prescription.** In the catalogue Utyun says “I’ll send the prescription.” On the [back of the sheet](letter-2.jpg) Bulgakov underlines three words separately. I read “I’m enclosing a copy of the prescription.” Compare *прилагаю* at the end of line 3 with the same word at the end of line 19. In the postscript Papa doubts the village has the medicine, but the cat insists, “I’m enclosing it anyway.” Whether a copy went with the letter is unknown.
 
 ## The letter
 
 ### Russian transcription
 
-We joined words split across lines and regularized spacing, punctuation and the spelling of *съел*. Italics represent the three underlined words about the prescription. We retain the cat’s *никоко* for *никакого* (“any at all”) in the postscript. The brackets mark two uncertainties. We tentatively follow M-Bulgakov.ru’s unusual *нищюю* before *корзинку*. After *с нами* we cannot resolve the middle of the word. The English provisionally follows Litfond’s *осторожность* (“caution”).
+I joined words split across lines and regularized spacing, punctuation and the spelling of *съел*. Italics represent the three underlined words about the prescription. I retain the cat’s *никоко* for *никакого* (“any at all”) in the postscript. The brackets mark two uncertainties. I tentatively follow M-Bulgakov.ru’s unusual *нищюю* before *корзинку*. After *с нами* I cannot resolve the middle of the word. The English provisionally follows Litfond’s *осторожность* (“caution”).
 
 > 22.VII.32
 >
@@ -78,7 +78,7 @@ We joined words split across lines and regularized spacing, punctuation and the 
 
 ### Facsimiles
 
-Litfond, auction 24, lot 318. One sheet, 19 × 14 cm. The photographs below show the two sides in reading order. We worked from the photographs. We have not examined the original sheet.
+Litfond, auction 24, lot 318. One sheet, 19 × 14 cm. The photographs below show the two sides in reading order. I worked from the photographs. I have not examined the original sheet.
 
 [![Front of the letter dated 22 July 1932. The cats ride to Dr Tobolkin’s in a basket.](letter-1.jpg)](letter-1.jpg)
 
@@ -94,6 +94,6 @@ Litfond, auction 24, lot 318. One sheet, 19 × 14 cm. The photographs below show
 
 Literary Notes. [Bulgakov’s “Letter from a Cat”](https://github.com/prinz-ai/literary-notes/tree/main/authors/bulgakov-mikhail/006-letter-from-a-cat). No. 006, 31 December 2026.
 
-First edition of this note. Research, transcription, and translation were prepared with AI assistance.
+First edition. I used AI to assist with research, transcription, and translation.
 
-Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
+I dedicate my original editorial work, transcription, and translation to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).

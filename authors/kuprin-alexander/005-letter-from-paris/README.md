@@ -12,9 +12,9 @@ On 20 October 1934, the New York newspaper *Новое русское слово
 
 T. A. Kaimanova’s 2016 *Купринская энциклопедия* (*Kuprin Encyclopedia*) includes a [chronology of the writer’s life and work, p. 783](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=784). Its last dated entry for 1934 records the publication of the story «Светлана» in the Paris newspaper *Возрождение* on **6 May**. The chronology then moves to 1935.
 
-A separate [alphabetical list of Kuprin’s works](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=787) in the same volume contains [924 numbered entries](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=823). Kaimanova includes newspaper articles, reviews and even brief notices. On [p. 813](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=814) the list goes straight from no. 694, «Рубец», to no. 695, «Русская душа». A title beginning «Рука дающего» would fall between them. We found no entry under the subtitle or the New York publication details either.
+A separate [alphabetical list of Kuprin’s works](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=787) in the same volume contains [924 numbered entries](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=823). Kaimanova includes newspaper articles, reviews and even brief notices. On [p. 813](https://dl.liblermont.ru/DL/Oktober_20/Kuprinskaya_enciklopedia_2020.pdf/download/Kuprinskaya_enciklopedia_2020.pdf#page=814) the list goes straight from no. 694, «Рубец», to no. 695, «Русская душа». A title beginning «Рука дающего» would fall between them. I found no entry under the subtitle or the New York publication details either.
 
-## What we found
+## What I found
 
 On [page 3 of the New York paper](page-3.jpg), a banner across the top reads «Сегодня - День Русского Ребенка» (“Today is Russian Children’s Day”). Immediately below it, in columns 6 and 7, is **«Рука дающего да не оскудеет.... Письмо из Парижа»** (“May the Giver’s Hand Never Be Empty… A Letter from Paris”).
 
@@ -43,11 +43,11 @@ One word makes a difference between the headline and the close. The headline use
 
 ## What remains uncertain
 
-**When did Kuprin write it?** The [date line](issue-date.jpg) establishes the publication date. Kuprin says only “this autumn.” The [Pushkin House bibliography of Alexei Remizov](https://pushdom.ru/remizov/Bibliografiay/pages/PartI/1933.html) documents an earlier Russian Children’s Day feature in the same newspaper on 21 October 1933, p. 3. We have not established whether Kuprin’s letter appeared there or elsewhere before October 1934.
+**When did Kuprin write it?** The [date line](issue-date.jpg) establishes the publication date. Kuprin says only “this autumn.” The [Pushkin House bibliography of Alexei Remizov](https://pushdom.ru/remizov/Bibliografiay/pages/PartI/1933.html) documents an earlier Russian Children’s Day feature in the same newspaper on 21 October 1933, p. 3. I have not established whether Kuprin’s letter appeared there or elsewhere before October 1934.
 
-**Has anyone recorded it since?** We checked the contents and searchable texts of Olga Figurnova’s [1999 collection](https://imwerden.de/pdf/kuprin_golos_ottuda_1919-1934_1999__ocr.pdf#page=633) and [expanded 2006 edition](https://imwerden.de/pdf/kuprin_khronika_sobyty_glazami_belogo_ofitsera_1919-1934_2006__ocr.pdf#page=572). Neither yielded the appeal under this title or phrases such as «Миллионы висят на ниточках» and «холодной, сырой мансарды». The editions overlap. On p. 571 of the later book Figurnova explains that she omitted over a hundred works, chiefly for lack of space.
+**Has anyone recorded it since?** I checked the contents and searchable texts of Olga Figurnova’s [1999 collection](https://imwerden.de/pdf/kuprin_golos_ottuda_1919-1934_1999__ocr.pdf#page=633) and [expanded 2006 edition](https://imwerden.de/pdf/kuprin_khronika_sobyty_glazami_belogo_ofitsera_1919-1934_2006__ocr.pdf#page=572). Neither yielded the appeal under this title or phrases such as «Миллионы висят на ниточках» and «холодной, сырой мансарды». The editions overlap. On p. 571 of the later book Figurnova explains that she omitted over a hundred works, chiefly for lack of space.
 
-We found no earlier scholarly identification in these sources or in public searches by title, date and distinctive wording. The strongest evidence for adding the piece is its absence from the encyclopedia’s list of works. Another bibliography or an earlier printing under a different title could change our assessment.
+I found no earlier scholarly identification in these sources or in public searches by title, date and distinctive wording. The strongest evidence for adding the piece is its absence from the encyclopedia’s list of works. Another bibliography or an earlier printing under a different title could change my assessment.
 
 ## The letter
 
@@ -61,7 +61,7 @@ Date line from p. 1 and clipping from p. 3 of [*Новое русское сло
 
 ### Russian transcription
 
-We joined words split across lines and regularized spacing. The four dots in the headline follow the newspaper. The first adjective before *сапожки* appears to read *цельные* (“whole, without holes”). We retain the apparent misprints *Тперь* and *откликнуться*. The translation follows the sense of *Теперь* and *откликнутся*.
+I joined words split across lines and regularized spacing. The four dots in the headline follow the newspaper. The first adjective before *сапожки* appears to read *цельные* (“whole, without holes”). I retain the apparent misprints *Тперь* and *откликнуться*. The translation follows the sense of *Теперь* and *откликнутся*.
 
 > РУКА ДАЮЩЕГО ДА НЕ ОСКУДЕЕТ....
 >
@@ -113,6 +113,6 @@ We joined words split across lines and regularized spacing. The four dots in the
 
 Literary Notes. [Kuprin’s Appeal for Children in Exile](https://github.com/prinz-ai/literary-notes/tree/main/authors/kuprin-alexander/005-letter-from-paris). No. 005, 26 December 2026.
 
-First edition. Research, transcription, and translation were prepared with AI assistance.
+First edition. I used AI to assist with research, transcription, and translation.
 
-Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
+I dedicate my original editorial work, transcription, and translation to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).

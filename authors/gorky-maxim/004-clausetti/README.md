@@ -4,7 +4,7 @@
 
 *Literary Notes · No. 004 · 24 December 2026 · An apparently uncollected letter and a corrected translation*
 
-The Russian Academy edition prints three letters from Capri dated 6 May 1911. A fourth, signed by Maxim Gorky and addressed to **Carlo Clausetti**, praises the prominence given to Russian music in Naples. The cover of a journal edited by Clausetti helps us identify the institution Gorky wished success.
+The Russian Academy edition prints three letters from Capri dated 6 May 1911. A fourth, signed by Maxim Gorky and addressed to **Carlo Clausetti**, praises the prominence given to Russian music in Naples. I identify the institution Gorky wished success by comparing the letter with the cover of a journal edited by Clausetti.
 
 [Italian](#italian-transcription) · [English](#english-translation) · [Русский перевод](#russian-translation) · [Manuscript](#facsimiles) · [Envelope](#the-envelope) · [Journal cover](#the-journal-cover) · [Printable note](note.pdf) · [Sources](#sources)
 
@@ -23,7 +23,7 @@ The [2002 academic edition, volume 9, p. 696](https://imwerden.de/pdf/gorky_pss_
 
 The [letters themselves](https://imwerden.de/pdf/gorky_pss_pisma_v_24t_tom09_2002__ocr.pdf#page=34) occupy pp. 32–34. Clausetti is absent from the [recipient index, p. 692](https://imwerden.de/pdf/gorky_pss_pisma_v_24t_tom09_2002__ocr.pdf#page=694). In the relevant column, the entry for *Киевской мысли* is followed by *Клейну* and *Клестову*.
 
-## What we found
+## What I found
 
 RR Auction offered a two-page letter in Italian in [May](https://www.rrauction.com/auctions/lot-detail/351364207410479-maxim-gorky-letter-signed-while-in-exile-you-have-made-ample-room-for-russian-music-which-is-particularly-dear-to-me/) and again in [November 2026](https://www.rrauction.com/auctions/lot-detail/351364207530556-maxim-gorky-letter-signed-while-in-exile-you-have-made-ample-room-for-russian-music-which-is-particularly-dear-to-me/). The photographs of both pages match across the two listings. They show one letter.
 
@@ -38,7 +38,7 @@ The solution is visible in the third line of the [signed page](letter-2.jpg).
 | [Drouot’s Italian translation of the auction description](https://drouot.com/it/l/35410628-maxim-gorky-letter-signed-while-in-exile-you-have-made-ample) | Augurando **a** Giuseppe Martucci … |
 | Manuscript | Augurando **alla** Giuseppe Martucci … |
 
-In Italian, *alla* combines *a* (“to”) with *la*, the feminine definite article. It points to a feminine noun understood by both correspondents. We supply *società* (“society”).
+In Italian, *alla* combines *a* (“to”) with *la*, the feminine definite article. It points to a feminine noun understood by both correspondents. I supply *società* (“society”).
 
 > I wish the Giuseppe Martucci [Concert Society] every success.
 
@@ -59,7 +59,7 @@ Two lines beneath the title identify the publisher and editor.
 
 In its first issue the society explained that it was resuming its meetings under the name of its late founder. [Laura Surian quotes the announcement](https://ripm.org/journals/sna) from pp. 1–2. [Michelangelo Pascale’s biography of the Clausetti family](https://www.treccani.it/enciclopedia/clausetti_%28Dizionario-Biografico%29/) independently describes Carlo’s role in the society and his editorship of *Symphonia*.
 
-The journal supplies the missing noun, the name of the institution, the city and the connection to the recipient. Gorky’s preceding sentence tells us what he valued about the programme. He was particularly pleased by the place given to Russian music alongside the great European symphonists.
+The journal supplies the missing noun, the name of the institution, the city and the connection to the recipient. In the preceding sentence Gorky expresses his delight at the place given to Russian music alongside the great European symphonists.
 
 ## What changes
 
@@ -71,11 +71,11 @@ The letter gives editors a fourth item for 6 May, immediately after the group nu
 
 **The identification is strong.** The name of the society fits the grammar and the contemporary evidence. The Italian *associarmi* expresses Gorky’s wish to join in the initiative. Whether he formally became a member, contributed money or attended a concert remains unknown. The letter names no particular composer whose music was performed.
 
-**The handwriting.** The signature differs in appearance from the body of the letter. We have examined photographs only. We leave open who wrote out the Italian text and in which language Gorky composed the message.
+**The handwriting.** The signature differs in appearance from the body of the letter. I have examined photographs only. I leave open who wrote out the Italian text and in which language Gorky composed the message.
 
-**Priority.** The letter was public by May 2026. We found no earlier published identification of the society in connection with this letter in the works below or in searches in Russian, Italian and English using the names, date and distinctive wording. The editors [explain in volume 1](https://imwerden.de/pdf/gorky_pss_pisma_v_24t_tom01_1997__ocr.pdf#page=11) that they could include only the material available to them and planned to treat some categories of correspondence separately. Our claim about the omission concerns volume 9.
+**Priority.** The letter was public by May 2026. I found no earlier published identification of the society in connection with this letter in the works below or in searches in Russian, Italian and English using the names, date and distinctive wording. The editors [explain in volume 1](https://imwerden.de/pdf/gorky_pss_pisma_v_24t_tom01_1997__ocr.pdf#page=11) that they could include only the material available to them and planned to treat some categories of correspondence separately. I can establish the omission only for volume 9.
 
-An earlier printing could still surface. One place to check is *Symphonia* itself. [Surian lists seven issues for 1911](https://ripm.org/journals/sna) and identifies copies in Pesaro and Florence. We have not examined the full run.
+An earlier printing could still surface. One place to check is *Symphonia* itself. [Surian lists seven issues for 1911](https://ripm.org/journals/sna) and identifies copies in Pesaro and Florence. I have not examined the full run.
 
 ## The letter
 
@@ -83,7 +83,7 @@ An earlier printing could still surface. One place to check is *Symphonia* itsel
 
 ### Italian transcription
 
-We have joined words divided at line endings and regularized spacing. We retain *Napoletana*, the comma after *notato*, and the abbreviated year. The page turns between *alla* and *musica russa*. Square brackets in the translations supply the name of the institution in full.
+I have joined words divided at line endings and regularized spacing. I retain *Napoletana*, the comma after *notato*, and the abbreviated year. The page turns between *alla* and *musica russa*. Square brackets in the translations supply the name of the institution in full.
 
 > Al Signor Carlo Clausetti
 >
@@ -173,6 +173,6 @@ Photographs from RR Auction, sale 753, lot 556. Select an image to open it at fu
 
 Literary Notes. [A Fourth Gorky Letter for 6 May 1911](https://github.com/prinz-ai/literary-notes/tree/main/authors/gorky-maxim/004-clausetti). No. 004, 24 December 2026.
 
-First edition. Research, transcription, and translations were prepared with AI assistance.
+First edition. I used AI to assist with research, transcription, and translation.
 
-Original editorial work, transcription, and translations are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
+I dedicate my original editorial work, transcription, and translations to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).

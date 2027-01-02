@@ -4,7 +4,7 @@
 
 *Literary Notes · No. 003 · 24 December 2026 · Identification of the subject of a letter*
 
-On 6 February 1936, Boris Pasternak asked Aleksandr Shcherbakov to reconsider an audit commission’s decision. We identify the woman he singled out as **Evgenia Nikolaevna Chebotarevskaya**, director of Moscow’s House of the Soviet Writer. He also spoke up for the other employees who were fired.
+On 6 February 1936, Boris Pasternak asked Aleksandr Shcherbakov to reconsider an audit commission’s decision. I identify the woman he singled out as **Evgenia Nikolaevna Chebotarevskaya**, director of Moscow’s House of the Soviet Writer. He also spoke up for the other employees who were fired.
 
 [Russian and English](#the-letter) · [Manuscript](letter.jpg) · [Envelope](envelope.jpg) · [Printable note](note.pdf) · [Sources](#sources)
 
@@ -14,16 +14,16 @@ On 6 February 1936, Boris Pasternak asked Aleksandr Shcherbakov to reconsider an
 
 **The dispute at the House.** In [*Повседневная жизнь советских писателей* (2005), p. 45](https://djvu.online/file/R08mzJOsRoh7d), historian Valentina Antipina describes a dispute over the House’s finances, including bonuses paid to staff. On 3 March 1936 the Secretariat of the Union of Soviet Writers reprimanded the director, E. Chebotarevskaya. It fired her deputy, Krylov, and the chief accountant, Serov. Antipina’s account of the decision makes no mention of an intervention by Pasternak.
 
-## What we found
+## What I found
 
 In August 2018 [RR Auction sold a signed letter](https://www.rrauction.com/auctions/lot-detail/33974410533588-boris-pasternak-pasternak-defends-the-target-of-a-stalinist-purge/) with its envelope. The catalogue gave the surname as “E. N. Chebotarevsky” and suggested that Pasternak was defending a fellow writer who had probably been imprisoned.
 
 The [envelope](envelope.jpg) names the recipient, Aleksandr Sergeyevich Shcherbakov. To see whom Pasternak was defending, look halfway down the [letter](letter.jpg). The name breaks across two lines, *Чебота-* at the right edge and *ревской* at the left.
 
-| Pasternak’s words | What they tell us |
+| Pasternak’s words | What they show |
 | --- | --- |
 | «в отношении Е. Н. Чеботаревской» | “In the case of E. N. Chebotarevskaya.” The phrase *в отношении* takes the genitive. The feminine form ends in *-ской*. The masculine surname Чеботаревский would appear here as *Чеботаревского*. |
-| «всех остальных уволенных» | “All the others who were fired.” The word *остальных* (“the others”) tells us that Pasternak counted her among them. |
+| «всех остальных уволенных» | “All the others who were fired.” The word *остальных* (“the others”) shows that Pasternak counted her among them. |
 
 The letter mentions a commission’s decision and asks for reconsideration. It says nothing about an arrest or imprisonment.
 
@@ -48,7 +48,7 @@ The strongest check comes **26 days after the letter**. Antipina names Chebotare
 
 ## What changes
 
-Antipina tells us how the director defended the payments and what the Union decided. The letter shows that Pasternak intervened before that meeting. He singled out the director’s case as especially unjust, then asked Shcherbakov to reconsider the decision for everyone affected.
+Antipina describes how the director defended the payments and what the Union decided. The letter shows that Pasternak intervened before that meeting. He singled out the director’s case as especially unjust, then asked Shcherbakov to reconsider the decision for everyone affected.
 
 The letter is absent from the 2005 edition. It belongs chronologically between nos. 748 and 749. It predates the earlier of the two letters to Shcherbakov printed in volume IX by more than seven years.
 
@@ -56,11 +56,11 @@ The letter is absent from the 2005 edition. It belongs chronologically between n
 
 ## What remains uncertain
 
-**Did the appeal make a difference?** Pasternak’s wording implies that Chebotarevskaya was to be fired. By 3 March the recorded sanction was a reprimand. The letter alone cannot tell us whether the commission’s decision had already taken effect, whether Shcherbakov received the appeal, or what influenced the Secretariat. Pasternak gives no names for the other employees. We cannot tell whether Krylov and Serov were among those he had in mind.
+**Did the appeal make a difference?** Pasternak’s wording implies that Chebotarevskaya was to be fired. By 3 March the recorded sanction was a reprimand. From the letter alone I cannot tell whether the commission’s decision had already taken effect, whether Shcherbakov received the appeal, or what influenced the Secretariat. Pasternak gives no names for the other employees. I cannot tell whether Krylov and Serov were among those he had in mind.
 
-**The identification is highly probable.** Pasternak gives the initials and surname but leaves the institution unnamed. The matching office, the recipient’s role, and the timing of the financial inquiry support the identification. We examined photographs, the published account, and the archive’s catalogue entry. We have not examined the physical letter or the full meeting transcript.
+**The identification is highly probable.** Pasternak gives the initials and surname but leaves the institution unnamed. The matching office, the recipient’s role, and the timing of the financial inquiry support the identification. I examined photographs, the published account, and the archive’s catalogue entry. I have not examined the physical letter or the full meeting transcript.
 
-**Priority is a separate question.** The auction photographs were public by August 2018. We found no earlier published connection between this letter and the disciplinary proceedings in the works cited below or in Russian and English searches by date, name, and distinctive phrases. We also looked for earlier auction descriptions in French and German. An earlier publication or identification could still surface.
+**Priority is a separate question.** The auction photographs were public by August 2018. I found no earlier published connection between this letter and the disciplinary proceedings in the works cited below or in Russian and English searches by date, name, and distinctive phrases. I also looked for earlier auction descriptions in French and German. An earlier publication or identification could still surface.
 
 ## The letter
 
@@ -68,7 +68,7 @@ The letter is absent from the 2005 edition. It belongs chronologically between n
 
 ### Russian transcription
 
-We have joined words split across lines and regularized spacing. The capitalization of «Ревизионной Комиссии» is uncertain. We read the mark after «дело» as a full stop and use a question mark in English.
+I have joined words split across lines and regularized spacing. The capitalization of «Ревизионной Комиссии» is uncertain. I read the mark after «дело» as a full stop and use a question mark in English.
 
 > Дорогой Александр Сергеевич!
 >
@@ -121,6 +121,6 @@ Photographs from RR Auction, sale 533, lot 588. The full page and the address si
 
 Literary Notes. [Whom Did Pasternak Defend in 1936?](https://github.com/prinz-ai/literary-notes/tree/main/authors/pasternak-boris/003-chebotarevskaya). No. 003, 24 December 2026.
 
-First edition. Research, transcription, and translations were prepared with AI assistance.
+First edition. I used AI to assist with research, transcription, and translation.
 
-Original editorial work, transcription, and translation are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
+I dedicate my original editorial work, transcription, and translation to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Citation is welcome. [Third-party material retains its existing rights status](../../../README.md#reuse).
