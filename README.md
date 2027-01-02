@@ -30,16 +30,16 @@ I dedicate my original contributions to the public domain under [CC0 1.0 Univers
 
 **Citation is welcome and optional under CC0.** Each note includes a suggested citation. For the collection as a whole, use [the collection citation](CITATION.cff).
 
-The dedication covers only rights the project holds. Historical texts, photographs, facsimiles, quoted scholarship, and other third-party materials retain their existing rights status. Follow the source credits in each note when reusing those materials.
+The dedication covers only rights I hold. Historical texts, photographs, facsimiles, quoted scholarship, and other third-party materials retain their existing rights status. Follow the source credits in each note when reusing those materials.
 
 ## How to check and cite a note
 
 Each note has a permanent number. The index lists new notes first. Author pages follow the dates of the documents. The date in the document column follows the original source, with any calendar conversion explained in the note.
 
-Start with the image and transcription, then compare the cited passages. Square brackets in a catalogue entry mark information supplied by the editors. The evidence for an identification and the evidence for its novelty are assessed separately.
+Start with the image and transcription, then compare the cited passages. In catalogue entries, square brackets mark editorial additions. The evidence for an identification and the evidence for its novelty are assessed separately.
 
 For a citation, see the end of the note. To point to the exact wording you read, open the note’s `README.md` on GitHub and press **y** to get a link to that revision.
 
-Corrections and earlier references are welcome through [Issues](https://github.com/prinz-ai/literary-notes/issues). Please include an edition and page, shelfmark, or public link. Substantive changes are recorded with the note.
+I welcome corrections and earlier references through [Issues](https://github.com/prinz-ai/literary-notes/issues). Please include an edition and page, shelfmark, or public link. Substantive changes are recorded with the note.
 
 Research, transcription, and translation are AI-assisted. These notes are open to scrutiny and have not undergone formal peer review.
