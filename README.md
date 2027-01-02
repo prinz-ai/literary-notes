@@ -1,6 +1,6 @@
 # Literary Notes
 
-Short research notes on writers and their works. Each note explains what scholars already knew, what the evidence adds, and what remains uncertain. Read the document in its original language or in English, and check the argument against the sources.
+These notes present discoveries of potential interest to literary scholars, including newly identified texts by the authors listed below and corrections to published editions. To my knowledge, none of these findings has previously been published or noted by scholars.
 
 [By author](#by-author) · [How to check and cite a note](#how-to-check-and-cite-a-note) · [Reuse under CC0](#reuse) · [Note template](TEMPLATE.md)
 
